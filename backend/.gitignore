@@ -1,0 +1,14 @@
+# Environment variables
+.env
+data/
+# Dependencies
+node_modules/
+
+# Logs
+*.log
+
+# Runtime data
+pids
+*.pid
+*.seed
+*.pid.lock
